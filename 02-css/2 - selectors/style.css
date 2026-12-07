@@ -1,0 +1,28 @@
+.main-1 {
+    background-color: bisque;
+}
+
+.main-2 {
+    background-color: aqua;
+}
+
+h1 {
+    background-color: red;
+}
+
+.main-1 > p {
+    background-color: orange;
+}
+
+.out {
+    background-color: green;
+}
+
+.in {
+    background-color: rgb(55, 0, 255)
+}
+
+.main-2 div {
+    padding: 20px;
+    background-color: magenta;
+}
