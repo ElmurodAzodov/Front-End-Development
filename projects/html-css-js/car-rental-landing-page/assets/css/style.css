@@ -11,7 +11,13 @@ nav {
     margin: auto;
     display: flex;
     justify-content: space-around;
+    align-items: center;
     border: 1px solid red;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
 }
 
 ul li {
@@ -21,3 +27,13 @@ ul li {
 ul {
     display: flex;
 }
+
+nav .middle li {
+    margin: 0 15px;
+}
+
+/* ============================================= */
+/* SECTION 1 */
+/* ============================================= */
+
+
